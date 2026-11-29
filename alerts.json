@@ -1,55 +1,115 @@
 {
   "terminal": "Institutional Macro Terminal",
-  "generated_at": "2026-11-29T06:19:47.169646Z",
+  "generated_at": "2026-11-29T06:25:09.567419Z",
   "market_regime": {
-    "regime": "AI",
-    "dominant_driver": "AI",
+    "regime": "COMMODITIES",
+    "dominant_driver": "COMMODITIES",
     "secondary_driver": "GENERAL",
     "signal_density": "LOW",
-    "critical_alerts": 0,
-    "high_alerts": 0,
-    "last_updated": "2026-11-29T06:19:47.169657Z"
+    "critical_alerts": 1,
+    "high_alerts": 1,
+    "last_updated": "2026-11-29T06:25:09.567431Z"
   },
   "top_signals": [
     {
-      "id": "4bf0f5606230e5ecd4615bd9132de077",
-      "title": "UK housebuilders embark on share buyback spree",
-      "summary": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
-      "link": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 12,
-      "severity": "MEDIUM",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [
-        "UK"
+      "id": "fd52d46ba7bd8b104b0b74a903c53cdc",
+      "title": "Oil Falls as Supply Glut Concerns Overshadow Hormuz Shipping Risks",
+      "summary": "Crude oil prices fell on Wednesday as the prospect of a market surplus offset concerns about disruptions to oil exports in the Middle East.Brent crude futures LCOc1 declined 44 cents, or 0.5%, to $90.96 a barrel at 1035 GMT. US West Texas Intermediate crude futures CLc1 slipped 62 cents\u2026",
+      "link": "https://www.marinelink.com/news/oil-falls-supply-glut-concerns-overshadow-544578",
+      "source": "MarineLink",
+      "score": 29,
+      "severity": "CRITICAL",
+      "regime": "COMMODITIES",
+      "tickers": [
+        "BRENT",
+        "WTI"
       ],
+      "regions": [],
       "assets": [
-        "AI"
+        "COMMODITIES",
+        "SHIPPING"
       ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "WTI",
+          "XAU",
+          "MINERS"
         ],
-        "bearish": []
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-11-29T06:18:52.822046Z"
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-11-29T06:25:04.626081Z"
     },
     {
-      "id": "6577e6ffd984bddbb949b738d5d8a3e6",
-      "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-      "summary": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced. However, more and more of that clean energy is also going to waste. In order to balance energy supply and demand, electric utilities rely on a process called curtailment, where they deliberately reduce the amount of energy produced by solar and wind farms in order to not overwhelm the energy grid. But a new MIT study asks: what if that excess clean energy could be used to power some of the United States\u2019 dirtiest sectors?\u2026",
-      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
-      "source": "OilPrice",
+      "id": "91f6b52aca82e840c1a0caeeb328d443",
+      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+      "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [
+        "MIDDLE_EAST"
+      ],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-11-29T06:24:12.539424Z"
+    },
+    {
+      "id": "798cc3e3e1ac94fb565e59f8a49cd653",
+      "title": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
+      "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC",
       "score": 10,
       "severity": "MEDIUM",
       "regime": "AI",
       "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-11-29T06:24:13.736203Z"
+    },
+    {
+      "id": "d1988c745c6b5bbe3a878f2eab19f8ea",
+      "title": "UK\u2019s long-awaited National Cyber Action Plan delayed until December",
+      "summary": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+      "link": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+      "source": "The Record",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
       "regions": [
-        "US"
+        "UK"
       ],
       "assets": [
         "AI"
@@ -63,83 +123,109 @@
         "bearish": []
       },
       "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-11-29T06:19:42.939389Z"
-    },
-    {
-      "id": "6414eeb809ef2015e965ac90023fc0b6",
-      "title": "Forget fintechs: it\u2019s Victorian building societies driving UK competition",
-      "summary": "It is not surprising that challengers have found it hard to catch up with big banks established generations before them",
-      "link": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 8,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [
-        "UK"
-      ],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-11-29T06:18:52.822102Z"
-    },
-    {
-      "id": "a957f17a199223c2cc7f504bca806503",
-      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
-      "summary": "The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas.",
-      "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
-      "source": "Japan Times",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-11-29T06:19:41.092962Z"
+      "published": "2026-11-29T06:25:06.560701Z"
     }
   ],
   "alerts": [
     {
-      "id": "4bf0f5606230e5ecd4615bd9132de077",
-      "title": "UK housebuilders embark on share buyback spree",
-      "summary": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
-      "link": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 12,
-      "severity": "MEDIUM",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [
-        "UK"
+      "id": "fd52d46ba7bd8b104b0b74a903c53cdc",
+      "title": "Oil Falls as Supply Glut Concerns Overshadow Hormuz Shipping Risks",
+      "summary": "Crude oil prices fell on Wednesday as the prospect of a market surplus offset concerns about disruptions to oil exports in the Middle East.Brent crude futures LCOc1 declined 44 cents, or 0.5%, to $90.96 a barrel at 1035 GMT. US West Texas Intermediate crude futures CLc1 slipped 62 cents\u2026",
+      "link": "https://www.marinelink.com/news/oil-falls-supply-glut-concerns-overshadow-544578",
+      "source": "MarineLink",
+      "score": 29,
+      "severity": "CRITICAL",
+      "regime": "COMMODITIES",
+      "tickers": [
+        "BRENT",
+        "WTI"
       ],
+      "regions": [],
       "assets": [
-        "AI"
+        "COMMODITIES",
+        "SHIPPING"
       ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "WTI",
+          "XAU",
+          "MINERS"
         ],
-        "bearish": []
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-11-29T06:18:52.822046Z"
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-11-29T06:25:04.626081Z"
     },
     {
-      "id": "6577e6ffd984bddbb949b738d5d8a3e6",
-      "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-      "summary": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced. However, more and more of that clean energy is also going to waste. In order to balance energy supply and demand, electric utilities rely on a process called curtailment, where they deliberately reduce the amount of energy produced by solar and wind farms in order to not overwhelm the energy grid. But a new MIT study asks: what if that excess clean energy could be used to power some of the United States\u2019 dirtiest sectors?\u2026",
-      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
-      "source": "OilPrice",
+      "id": "91f6b52aca82e840c1a0caeeb328d443",
+      "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+      "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+      "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [
+        "MIDDLE_EAST"
+      ],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-11-29T06:24:12.539424Z"
+    },
+    {
+      "id": "798cc3e3e1ac94fb565e59f8a49cd653",
+      "title": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota",
+      "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC",
       "score": 10,
       "severity": "MEDIUM",
       "regime": "AI",
       "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-11-29T06:24:13.736203Z"
+    },
+    {
+      "id": "d1988c745c6b5bbe3a878f2eab19f8ea",
+      "title": "UK\u2019s long-awaited National Cyber Action Plan delayed until December",
+      "summary": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
+      "link": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
+      "source": "The Record",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
       "regions": [
-        "US"
+        "UK"
       ],
       "assets": [
         "AI"
@@ -153,41 +239,7 @@
         "bearish": []
       },
       "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-11-29T06:19:42.939389Z"
-    },
-    {
-      "id": "6414eeb809ef2015e965ac90023fc0b6",
-      "title": "Forget fintechs: it\u2019s Victorian building societies driving UK competition",
-      "summary": "It is not surprising that challengers have found it hard to catch up with big banks established generations before them",
-      "link": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 8,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [
-        "UK"
-      ],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-11-29T06:18:52.822102Z"
-    },
-    {
-      "id": "a957f17a199223c2cc7f504bca806503",
-      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
-      "summary": "The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas.",
-      "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
-      "source": "Japan Times",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-11-29T06:19:41.092962Z"
+      "published": "2026-11-29T06:25:06.560701Z"
     }
   ]
 }
