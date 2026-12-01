@@ -1,47 +1,193 @@
 {
   "terminal": "Institutional Macro Terminal",
-  "generated_at": "2026-12-01T02:16:43.228174Z",
+  "generated_at": "2026-12-01T02:26:36.390232Z",
   "market_regime": {
-    "regime": "AI",
-    "dominant_driver": "AI",
+    "regime": "GEO-SHOCK",
+    "dominant_driver": "GEO-SHOCK",
     "secondary_driver": "GENERAL",
     "signal_density": "LOW",
-    "critical_alerts": 0,
-    "high_alerts": 1,
-    "last_updated": "2026-12-01T02:16:43.228190Z"
+    "critical_alerts": 1,
+    "high_alerts": 5,
+    "last_updated": "2026-12-01T02:26:36.390245Z"
   },
   "top_signals": [
     {
-      "id": "c7f2f162d249e7fadee8b0d3db8cc450",
-      "title": "Asian Shares Advance as Tech Leads, Bonds Steady: Markets Wrap",
-      "summary": "Asian stocks rose for a fourth consecutive day as sustained investor appetite for technology shares fueled further gains in the artificial intelligence trade. Treasuries held their losses from the previous session.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg",
-      "score": 18,
-      "severity": "HIGH",
-      "regime": "AI",
+      "id": "3c9eb92846558c87ee29931de06af9d5",
+      "title": "Warsh, Opening Remarks",
+      "summary": "Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California",
+      "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+      "source": "Federal Reserve",
+      "score": 26,
+      "severity": "CRITICAL",
+      "regime": "GEO-SHOCK",
       "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T02:25:37.396622Z"
+    },
+    {
+      "id": "3dd495f36f231bd2bccc964b658a6545",
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "source": "Federal Reserve",
+      "score": 23,
+      "severity": "HIGH",
+      "regime": "RATES",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "DXY",
+          "JPY"
+        ],
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
+      },
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T02:25:37.293555Z"
+    },
+    {
+      "id": "cfd1355df357baa9a4d121430f87f3d6",
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+      "source": "The Block",
+      "score": 21,
+      "severity": "HIGH",
+      "regime": "CRYPTO",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
       "regions": [],
       "assets": [
         "AI",
-        "EQUITIES"
+        "CRYPTO"
       ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "BTC",
+          "ETH"
         ],
-        "bearish": []
+        "bearish": [
+          "USD"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T02:15:40.444516Z"
+      "why_it_matters": "Digital asset volatility and institutional crypto positioning changes.",
+      "published": "2026-12-01T02:26:32.771663Z"
     },
     {
-      "id": "fafd06538209df6e8835b4f356125826",
-      "title": "Agencies extend comment period for proposed third-party risk management guidance",
-      "summary": "Agencies extend comment period for proposed third-party risk management guidance",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "id": "4eb2d22d0154d5b06f935833118efe1c",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "summary": "AI start-up\u2019s announcement sparks security concerns from global cryptographers",
+      "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 17,
+      "severity": "HIGH",
+      "regime": "CRYPTO",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "BTC",
+          "ETH"
+        ],
+        "bearish": [
+          "USD"
+        ]
+      },
+      "why_it_matters": "Digital asset volatility and institutional crypto positioning changes.",
+      "published": "2026-12-01T02:25:35.363959Z"
+    },
+    {
+      "id": "1fc7e3c885a081397fb8d42af2e84896",
+      "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+      "summary": "<p>On Oct. 28, the White House announced the long-awaited results of last year&#8217;s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance &#8220;poses risks to the United States industrial base and threatens&#8230; long-term competitiveness&#8230; in a sector that is increasingly vital to national security.&#8221; President Donald Trump ordered new trade negotiations to &#8220;adjust robotics imports&#8221; to the United States.If these new negotiations proceed, the Trump administration should focus on building greater industrial cooperation on robotics with allies and partners through</p>\n<p>The post <a href=\"https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/\">Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
+      "link": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+      "source": "War on the Rocks",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [
+        "US"
+      ],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T02:26:31.863943Z"
+    },
+    {
+      "id": "2aecba548dd10a93210b8d07d6d3139e",
+      "title": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5\" target=\"_blank\">COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5",
+      "source": "Google Macro",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T02:26:34.546434Z"
+    },
+    {
+      "id": "12af8b5c44b198310c1d74c35616d07b",
+      "title": "Cook, The U.S. Economy in Global Context",
+      "summary": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
       "source": "Federal Reserve",
       "score": 10,
       "severity": "MEDIUM",
@@ -51,143 +197,300 @@
       "assets": [],
       "market_impact": {},
       "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:15:45.451090Z"
+      "published": "2026-12-01T02:25:37.396556Z"
     },
     {
-      "id": "96294c5be4c75e5df5021f318d4a7395",
-      "title": "Indonesian Dollar Bonds Lose Most in Asia as Headwinds Mount",
-      "summary": "Indonesian bonds, pressured by concerns about government policy shifts, led declines among Asian investment-grade dollar notes in November, as risk premiums over regional peers widened to their most in four years.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/indonesian-dollar-bonds-lose-most-in-asia-as-headwinds-mount",
-      "source": "Bloomberg",
-      "score": 9,
+      "id": "f1daab50a93186b5a86de9c6d7d650c6",
+      "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies",
+      "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
+      "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 8,
       "severity": "MEDIUM",
       "regime": "GENERAL",
-      "tickers": [
-        "DXY"
-      ],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:15:40.444575Z"
-    },
-    {
-      "id": "300462b4c8fa29ecfd0a48d96184e45c",
-      "title": "Osaka\u2019s iconic Glico sign to get a new look next spring",
-      "summary": "The next iteration of the sign will feature LED lighting and will depict the runner with raised arms seen on previous versions.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/01/companies/glico-sign-osaka-running-man/",
-      "source": "Japan Times",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T02:16:35.171037Z"
-    },
-    {
-      "id": "ce8a508182123a16b677e9e8997dce83",
-      "title": "Princess Aiko turns 25 years old",
-      "summary": "The only child of Emperor Naruhito and Empress Masako has recently broadened her activities as an adult member of the imperial family.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/01/japan/japan-princess-aiko-turns-25/",
-      "source": "Japan Times",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T02:16:35.171074Z"
-    },
-    {
-      "id": "31b94613b18d841094116a2755aef194",
-      "title": "Prudential Life submits business improvement plan in wake of scandal",
-      "summary": "Gibraltar Life Insurance and Prudential Holdings have also submitted plans, with pay cuts announced for a total of six executives.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/01/companies/prudential-life-business-improvement-plan/",
-      "source": "Japan Times",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
       "tickers": [],
       "regions": [],
       "assets": [],
       "market_impact": {},
       "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:16:35.170973Z"
+      "published": "2026-12-01T02:25:35.647990Z"
     },
     {
-      "id": "8e20fc3ae5779a6f8872dfe1b25e79a1",
-      "title": "Hedge fund Ariake grows to \u00a5300 billion with bets on Japan\u2019s regional banks",
-      "summary": "Ariake is betting that regional lenders will improve their businesses and stock prices in an era of positive Japanese interest rates.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/01/companies/japan-ariake-capital-regional-bank-investments/",
-      "source": "Japan Times",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
+      "id": "2b974030af25081361be46a0f54b07ae",
+      "title": "Personal Income and Outlays, September 2026",
+      "summary": "<p>Personal income increased $54.5 billion (0.2 percent at a monthly rate) in September, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)&ndash;personal income less personal current taxes&ndash;increased $52.7 billion (0.2 percent), and personal consumption expenditures (PCE) increased $113.1 billion (0.5 percent). Personal outlays&ndash;the sum of PCE, personal interest payments, and personal current transfer payments&ndash;increased $113.0 billion in September. Personal saving was $911.1 billion, and the personal saving rate&ndash;personal saving as a percentage of DPI&ndash;was 3.8 percent.\n</p>",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+      "source": "BEA",
+      "score": 8,
+      "severity": "MEDIUM",
+      "regime": "INFLATION",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "COMMODITIES"
+        ],
+        "bearish": [
+          "BONDS",
+          "GROWTH"
+        ]
+      },
+      "why_it_matters": "Inflation expectations impacting rate path, bonds and global risk assets.",
+      "published": "2026-12-01T02:26:17.271596Z"
+    },
+    {
+      "id": "f18a07849abbf45af12abe58223c03a8",
+      "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTFmd21wUnpNdnAtYlRFM3pTc2hVaTZibzR4ejRhdnhHMkZEM1AwUmVmNTlsWm03OXV3R3B1Ulhnd3JYWnBWQ2tabTRpMVlCUkVtcW9lNTJkTWxMQWJNTXpxc3dsVG9JU2lIbXNTdGU4NG1XSnRWY3BzQUFPcEF0ZXRwaEowcGVwbzdVSFZidnU2cEZRM2lNRU1HaW9WR1U4V19fUDFlaDNCSDZCTHhFQW5JNHJyMk1xblhoOXpDZW9GVVZHUkVRM2tzVjU5b1E?oc=5\" target=\"_blank\">What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTFmd21wUnpNdnAtYlRFM3pTc2hVaTZibzR4ejRhdnhHMkZEM1AwUmVmNTlsWm03OXV3R3B1Ulhnd3JYWnBWQ2tabTRpMVlCUkVtcW9lNTJkTWxMQWJNTXpxc3dsVG9JU2lIbXNTdGU4NG1XSnRWY3BzQUFPcEF0ZXRwaEowcGVwbzdVSFZidnU2cEZRM2lNRU1HaW9WR1U4V19fUDFlaDNCSDZCTHhFQW5JNHJyMk1xblhoOXpDZW9GVVZHUkVRM2tzVjU5b1E?oc=5",
+      "source": "Google Macro",
+      "score": 8,
+      "severity": "MEDIUM",
+      "regime": "INFLATION",
       "tickers": [],
       "regions": [
-        "JAPAN"
+        "UK"
       ],
+      "assets": [
+        "EQUITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "COMMODITIES"
+        ],
+        "bearish": [
+          "BONDS",
+          "GROWTH"
+        ]
+      },
+      "why_it_matters": "Inflation expectations impacting rate path, bonds and global risk assets.",
+      "published": "2026-12-01T02:26:36.390182Z"
+    },
+    {
+      "id": "285467269c10299057d9c73ac4d0751c",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-01T02:26:32.875097Z"
+    },
+    {
+      "id": "e266c7b3c959d5d0e610491a331d21fe",
+      "title": "U.S. International Trade in Goods and Services, September 2026",
+      "summary": "<p>The U.S. goods and services trade deficit decreased in September 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit decreased from $105.7 billion in August (revised) to $105.0 billion in September, as exports increased more than imports. The goods deficit decreased $0.7 billion in September to $135.9 billion. The services surplus decreased less than $0.1 billion in September to $30.9 billion.</p>",
+      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
+      "source": "BEA",
+      "score": 1,
+      "severity": "LOW",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [],
       "assets": [],
       "market_impact": {},
       "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:16:35.171143Z"
+      "published": "2026-12-01T02:26:17.271495Z"
     }
   ],
   "alerts": [
     {
-      "id": "c7f2f162d249e7fadee8b0d3db8cc450",
-      "title": "Asian Shares Advance as Tech Leads, Bonds Steady: Markets Wrap",
-      "summary": "Asian stocks rose for a fourth consecutive day as sustained investor appetite for technology shares fueled further gains in the artificial intelligence trade. Treasuries held their losses from the previous session.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg",
-      "score": 18,
-      "severity": "HIGH",
-      "regime": "AI",
+      "id": "3c9eb92846558c87ee29931de06af9d5",
+      "title": "Warsh, Opening Remarks",
+      "summary": "Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California",
+      "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+      "source": "Federal Reserve",
+      "score": 26,
+      "severity": "CRITICAL",
+      "regime": "GEO-SHOCK",
       "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T02:25:37.396622Z"
+    },
+    {
+      "id": "3dd495f36f231bd2bccc964b658a6545",
+      "title": "Federal Reserve issues FOMC statement",
+      "summary": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "source": "Federal Reserve",
+      "score": 23,
+      "severity": "HIGH",
+      "regime": "RATES",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "DXY",
+          "JPY"
+        ],
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
+      },
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T02:25:37.293555Z"
+    },
+    {
+      "id": "cfd1355df357baa9a4d121430f87f3d6",
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.",
+      "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+      "source": "The Block",
+      "score": 21,
+      "severity": "HIGH",
+      "regime": "CRYPTO",
+      "tickers": [
+        "BTC",
+        "ETH"
+      ],
       "regions": [],
       "assets": [
         "AI",
-        "EQUITIES"
+        "CRYPTO"
       ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "BTC",
+          "ETH"
         ],
-        "bearish": []
+        "bearish": [
+          "USD"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T02:15:40.444516Z"
+      "why_it_matters": "Digital asset volatility and institutional crypto positioning changes.",
+      "published": "2026-12-01T02:26:32.771663Z"
     },
     {
-      "id": "fafd06538209df6e8835b4f356125826",
-      "title": "Agencies extend comment period for proposed third-party risk management guidance",
-      "summary": "Agencies extend comment period for proposed third-party risk management guidance",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "id": "4eb2d22d0154d5b06f935833118efe1c",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "summary": "AI start-up\u2019s announcement sparks security concerns from global cryptographers",
+      "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 17,
+      "severity": "HIGH",
+      "regime": "CRYPTO",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "BTC",
+          "ETH"
+        ],
+        "bearish": [
+          "USD"
+        ]
+      },
+      "why_it_matters": "Digital asset volatility and institutional crypto positioning changes.",
+      "published": "2026-12-01T02:25:35.363959Z"
+    },
+    {
+      "id": "1fc7e3c885a081397fb8d42af2e84896",
+      "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+      "summary": "<p>On Oct. 28, the White House announced the long-awaited results of last year&#8217;s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance &#8220;poses risks to the United States industrial base and threatens&#8230; long-term competitiveness&#8230; in a sector that is increasingly vital to national security.&#8221; President Donald Trump ordered new trade negotiations to &#8220;adjust robotics imports&#8221; to the United States.If these new negotiations proceed, the Trump administration should focus on building greater industrial cooperation on robotics with allies and partners through</p>\n<p>The post <a href=\"https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/\">Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
+      "link": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+      "source": "War on the Rocks",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [
+        "US"
+      ],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T02:26:31.863943Z"
+    },
+    {
+      "id": "2aecba548dd10a93210b8d07d6d3139e",
+      "title": "COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5\" target=\"_blank\">COMMENTARY: LNG glut offers a bargain war-scarred buyers can\u2019t ignore</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ1o1MmxORkZ6dWlqdHB6OV9GTGVJZk1OWUY1Wk1kRGhBdEJzNHFCejRiLWhqZHQ5a1oyYmZOcEQ0NmNtdXNMNWlIWGEtNTd6cHVVbUV3VjJOelZMSGx6YUJ3VHhxaWFnUmkzdmZMM29kVThXOUQyb2RQLW1LUlVfbHp4SEJ2WXEzQ0xyeGJWOTd1YjVWYWZEcWJ1UjFDeDJBdkxzTXJuaHJkVF9pc2t6OVVPTk1WN3owWERWQV9kekw?oc=5",
+      "source": "Google Macro",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T02:26:34.546434Z"
+    },
+    {
+      "id": "12af8b5c44b198310c1d74c35616d07b",
+      "title": "Cook, The U.S. Economy in Global Context",
+      "summary": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile",
+      "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
       "source": "Federal Reserve",
       "score": 10,
       "severity": "MEDIUM",
@@ -197,109 +500,136 @@
       "assets": [],
       "market_impact": {},
       "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:15:45.451090Z"
+      "published": "2026-12-01T02:25:37.396556Z"
     },
     {
-      "id": "96294c5be4c75e5df5021f318d4a7395",
-      "title": "Indonesian Dollar Bonds Lose Most in Asia as Headwinds Mount",
-      "summary": "Indonesian bonds, pressured by concerns about government policy shifts, led declines among Asian investment-grade dollar notes in November, as risk premiums over regional peers widened to their most in four years.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/indonesian-dollar-bonds-lose-most-in-asia-as-headwinds-mount",
-      "source": "Bloomberg",
-      "score": 9,
+      "id": "f1daab50a93186b5a86de9c6d7d650c6",
+      "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies",
+      "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
+      "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 8,
       "severity": "MEDIUM",
       "regime": "GENERAL",
-      "tickers": [
-        "DXY"
-      ],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:15:40.444575Z"
-    },
-    {
-      "id": "300462b4c8fa29ecfd0a48d96184e45c",
-      "title": "Osaka\u2019s iconic Glico sign to get a new look next spring",
-      "summary": "The next iteration of the sign will feature LED lighting and will depict the runner with raised arms seen on previous versions.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/01/companies/glico-sign-osaka-running-man/",
-      "source": "Japan Times",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T02:16:35.171037Z"
-    },
-    {
-      "id": "ce8a508182123a16b677e9e8997dce83",
-      "title": "Princess Aiko turns 25 years old",
-      "summary": "The only child of Emperor Naruhito and Empress Masako has recently broadened her activities as an adult member of the imperial family.",
-      "link": "https://www.japantimes.co.jp/news/2026/12/01/japan/japan-princess-aiko-turns-25/",
-      "source": "Japan Times",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T02:16:35.171074Z"
-    },
-    {
-      "id": "31b94613b18d841094116a2755aef194",
-      "title": "Prudential Life submits business improvement plan in wake of scandal",
-      "summary": "Gibraltar Life Insurance and Prudential Holdings have also submitted plans, with pay cuts announced for a total of six executives.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/01/companies/prudential-life-business-improvement-plan/",
-      "source": "Japan Times",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
       "tickers": [],
       "regions": [],
       "assets": [],
       "market_impact": {},
       "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:16:35.170973Z"
+      "published": "2026-12-01T02:25:35.647990Z"
     },
     {
-      "id": "8e20fc3ae5779a6f8872dfe1b25e79a1",
-      "title": "Hedge fund Ariake grows to \u00a5300 billion with bets on Japan\u2019s regional banks",
-      "summary": "Ariake is betting that regional lenders will improve their businesses and stock prices in an era of positive Japanese interest rates.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/01/companies/japan-ariake-capital-regional-bank-investments/",
-      "source": "Japan Times",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
+      "id": "2b974030af25081361be46a0f54b07ae",
+      "title": "Personal Income and Outlays, September 2026",
+      "summary": "<p>Personal income increased $54.5 billion (0.2 percent at a monthly rate) in September, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)&ndash;personal income less personal current taxes&ndash;increased $52.7 billion (0.2 percent), and personal consumption expenditures (PCE) increased $113.1 billion (0.5 percent). Personal outlays&ndash;the sum of PCE, personal interest payments, and personal current transfer payments&ndash;increased $113.0 billion in September. Personal saving was $911.1 billion, and the personal saving rate&ndash;personal saving as a percentage of DPI&ndash;was 3.8 percent.\n</p>",
+      "link": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+      "source": "BEA",
+      "score": 8,
+      "severity": "MEDIUM",
+      "regime": "INFLATION",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "COMMODITIES"
+        ],
+        "bearish": [
+          "BONDS",
+          "GROWTH"
+        ]
+      },
+      "why_it_matters": "Inflation expectations impacting rate path, bonds and global risk assets.",
+      "published": "2026-12-01T02:26:17.271596Z"
+    },
+    {
+      "id": "f18a07849abbf45af12abe58223c03a8",
+      "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTFmd21wUnpNdnAtYlRFM3pTc2hVaTZibzR4ejRhdnhHMkZEM1AwUmVmNTlsWm03OXV3R3B1Ulhnd3JYWnBWQ2tabTRpMVlCUkVtcW9lNTJkTWxMQWJNTXpxc3dsVG9JU2lIbXNTdGU4NG1XSnRWY3BzQUFPcEF0ZXRwaEowcGVwbzdVSFZidnU2cEZRM2lNRU1HaW9WR1U4V19fUDFlaDNCSDZCTHhFQW5JNHJyMk1xblhoOXpDZW9GVVZHUkVRM2tzVjU5b1E?oc=5\" target=\"_blank\">What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTFmd21wUnpNdnAtYlRFM3pTc2hVaTZibzR4ejRhdnhHMkZEM1AwUmVmNTlsWm03OXV3R3B1Ulhnd3JYWnBWQ2tabTRpMVlCUkVtcW9lNTJkTWxMQWJNTXpxc3dsVG9JU2lIbXNTdGU4NG1XSnRWY3BzQUFPcEF0ZXRwaEowcGVwbzdVSFZidnU2cEZRM2lNRU1HaW9WR1U4V19fUDFlaDNCSDZCTHhFQW5JNHJyMk1xblhoOXpDZW9GVVZHUkVRM2tzVjU5b1E?oc=5",
+      "source": "Google Macro",
+      "score": 8,
+      "severity": "MEDIUM",
+      "regime": "INFLATION",
       "tickers": [],
       "regions": [
-        "JAPAN"
+        "UK"
       ],
+      "assets": [
+        "EQUITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "COMMODITIES"
+        ],
+        "bearish": [
+          "BONDS",
+          "GROWTH"
+        ]
+      },
+      "why_it_matters": "Inflation expectations impacting rate path, bonds and global risk assets.",
+      "published": "2026-12-01T02:26:36.390182Z"
+    },
+    {
+      "id": "285467269c10299057d9c73ac4d0751c",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-01T02:26:32.875097Z"
+    },
+    {
+      "id": "e266c7b3c959d5d0e610491a331d21fe",
+      "title": "U.S. International Trade in Goods and Services, September 2026",
+      "summary": "<p>The U.S. goods and services trade deficit decreased in September 2026 according to the U.S. Bureau of Economic Analysis and the U.S. Census Bureau. The deficit decreased from $105.7 billion in August (revised) to $105.0 billion in September, as exports increased more than imports. The goods deficit decreased $0.7 billion in September to $135.9 billion. The services surplus decreased less than $0.1 billion in September to $30.9 billion.</p>",
+      "link": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
+      "source": "BEA",
+      "score": 1,
+      "severity": "LOW",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [],
       "assets": [],
       "market_impact": {},
       "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T02:16:35.171143Z"
+      "published": "2026-12-01T02:26:17.271495Z"
+    },
+    {
+      "id": "9dcabf331ac8b41e19d8b2f18da8ffb1",
+      "title": "Exclusive | Citigroup\u2019s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks - WSJ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOQy1kR1lWdjRPckd1eTRvc3h6LUQ0S1ktcy1hWVpPQnBya1lrc29Hd3VDRjFDZUJ4ZGktZ0doYVJUdUMwRDFuaDVhMEJTa1N1WjlBNmxjdUpZcTlfSTYtQnp2S2QzaHlubVZWSXd2eGpMd29oelhkY0F6S1BTNDczTFktcjlrNE5ZTzVnb2kxZC1ERWZWV3E4REZIT3dqSmJDNHlITHlTYjhIM3IwRjhPVVowZjBDQQ?oc=5\" target=\"_blank\">Exclusive | Citigroup\u2019s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQy1kR1lWdjRPckd1eTRvc3h6LUQ0S1ktcy1hWVpPQnBya1lrc29Hd3VDRjFDZUJ4ZGktZ0doYVJUdUMwRDFuaDVhMEJTa1N1WjlBNmxjdUpZcTlfSTYtQnp2S2QzaHlubVZWSXd2eGpMd29oelhkY0F6S1BTNDczTFktcjlrNE5ZTzVnb2kxZC1ERWZWV3E4REZIT3dqSmJDNHlITHlTYjhIM3IwRjhPVVowZjBDQQ?oc=5",
+      "source": "Google Macro",
+      "score": 1,
+      "severity": "LOW",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {},
+      "why_it_matters": "Macro-sensitive market development.",
+      "published": "2026-12-01T02:26:35.636964Z"
     }
   ]
 }
