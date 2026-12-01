@@ -1,64 +1,113 @@
 {
   "terminal": "Institutional Macro Terminal",
-  "generated_at": "2026-12-01T23:24:51.811495Z",
+  "generated_at": "2026-12-01T23:30:18.879727Z",
   "market_regime": {
-    "regime": "AI",
-    "dominant_driver": "AI",
+    "regime": "GEO-SHOCK",
+    "dominant_driver": "GEO-SHOCK",
     "secondary_driver": "GENERAL",
     "signal_density": "LOW",
-    "critical_alerts": 2,
-    "high_alerts": 1,
-    "last_updated": "2026-12-01T23:24:51.811506Z"
+    "critical_alerts": 0,
+    "high_alerts": 5,
+    "last_updated": "2026-12-01T23:30:18.879745Z"
   },
   "top_signals": [
     {
-      "id": "d5cd4b9dd63a58995cab8a85569c80f9",
-      "title": "Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap",
-      "summary": "Asian stocks were poised to extend their longest winning streak since September as a rally in US semiconductor shares bolstered confidence in the artificial intelligence trade, prompting investors to shift away from bonds.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg",
-      "score": 31,
-      "severity": "CRITICAL",
-      "regime": "AI",
-      "tickers": [
-        "JPY"
-      ],
+      "id": "afd5aa6bc66c7082d20439cc81a8469d",
+      "title": "BOJ officials said to see high chance of December hike",
+      "summary": "The latest pricing in overnight index swaps imply investors see a roughly 93% probability of a rate hike at the upcoming BOJ gathering.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/",
+      "source": "Japan Times",
+      "score": 22,
+      "severity": "HIGH",
+      "regime": "RATES",
+      "tickers": [],
       "regions": [],
       "assets": [
-        "AI",
-        "EQUITIES",
-        "FX"
+        "AI"
       ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "DXY",
+          "JPY"
         ],
-        "bearish": []
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:31.575464Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T23:30:09.614036Z"
     },
     {
-      "id": "e3e0d851cf8cffe69ad74ef8e926675d",
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp\" /></p><p>Bitcoin slipped below $61,000 at Tuesday\u2019s Wall Street open as Israel denied seeking US approval to strike Iran.</p>",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "score": 30,
-      "severity": "CRITICAL",
-      "regime": "GEO-SHOCK",
-      "tickers": [
-        "BTC",
-        "WTI"
-      ],
-      "regions": [
-        "MIDDLE_EAST"
-      ],
+      "id": "ba6fcfcc28ae99bf967268127fc943b8",
+      "title": "Chile Central Bank Governor Will Quit Board in February",
+      "summary": "Chile Central Bank Chief Rosanna Costa said she will leave the board in February, giving President Jos\u00e9 Antonio Kast the chance to appoint a new top policymaker as the economy struggles with a downturn and renewed inflation pressures.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
+      "source": "Bloomberg",
+      "score": 20,
+      "severity": "HIGH",
+      "regime": "INFLATION",
+      "tickers": [],
+      "regions": [],
       "assets": [
-        "COMMODITIES",
-        "CRYPTO"
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "COMMODITIES"
+        ],
+        "bearish": [
+          "BONDS",
+          "GROWTH"
+        ]
+      },
+      "why_it_matters": "Inflation expectations impacting rate path, bonds and global risk assets.",
+      "published": "2026-12-01T23:29:55.439336Z"
+    },
+    {
+      "id": "0001e7789cd1ec8aadf66a93be49f426",
+      "title": "Warren Buffett dies at 96",
+      "summary": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
+      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 18,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T23:29:57.612652Z"
+    },
+    {
+      "id": "c5289855df65dedea3c3909819fcb2c5",
+      "title": "Big tech targets the legal market as Amazon launches AI tools for contract work",
+      "summary": "<p> <img alt=\"Amazon Web Services is the latest tech firm to roll out an AI tool\" src=\"https://www.cityam.com/wp-content/uploads/2025/05/Amazon-11-24_747-e1746606011113.jpg?w=1200\" /> </p>Amazon Web Services (AWS)&#8217;s rollout of new legal AI agents marks a major shift in how law is practised, and could soon trigger a surge in litigation, warned one AI-native law firm founder. On Monday, AWS, a cloud computing platform that allows businesses and government organisations to run applications without buying physical hardware, said it <a href=\"https://www.cityam.com/big-tech-targets-the-legal-market-as-amazon-launches-ai-tools-for-contract-work/\">[...]</a>",
+      "link": "https://www.cityam.com/big-tech-targets-the-legal-market-as-amazon-launches-ai-tools-for-contract-work/",
+      "source": "CityAM",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
       ],
       "market_impact": {
         "bullish": [
@@ -74,51 +123,76 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-01T23:24:48.186354Z"
+      "published": "2026-12-01T23:30:07.643318Z"
     },
     {
-      "id": "fda2e9d3c45c8afb3625d1edb53358ce",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nvidia CEO faces closed-door congressional panel over China security concerns\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png\" /></p><p>Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.</p>",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "46948e55ec320287a6e445b63e9fc499",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Warren Buffett, billionaire investor and Berkshire icon, dies at 96\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg\" /></p><p>Buffett was a titan of finance and was worth $144 billion when he retired earlier in the year, according to Forbes. </p>",
+      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
-      "score": 18,
+      "score": 15,
       "severity": "HIGH",
-      "regime": "AI",
-      "tickers": [
-        "NVDA"
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
       ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T23:30:15.348246Z"
+    },
+    {
+      "id": "d7171917670b0d2145080ace6ffdc411",
+      "title": "Empower CEO on Integrating Private Assets Into 401KS",
+      "summary": "Empower CEO Ed Murphy, whose company has about $2.3 trillion in assets under administration, discusses how retirement investing is changing. Murphy discusses the growing complexity of planning for retirement and the traditional approach of shifting investments as people age. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/empower-ceo-on-integrating-private-assets-into-401ks-video",
+      "source": "Bloomberg",
+      "score": 13,
+      "severity": "MEDIUM",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-01T23:29:55.439423Z"
+    },
+    {
+      "id": "de25d66a296f2a8fcf0ef8c83bdb8970",
+      "title": "North Korea\u2019s Kim Jong Un holds talks with China\u2019s Xi in historic state visit",
+      "summary": "Kim Jong Un met Xi Jinping in Beijing on his first state visit to China, the first by a North Korean leader since Kim Il Sung\u2019s 1982 trip.",
+      "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+      "source": "CNBC",
+      "score": 12,
+      "severity": "MEDIUM",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
       "regions": [
         "CHINA"
       ],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:48.186276Z"
-    },
-    {
-      "id": "746137c67e095f9baaad3a3e94b30e1b",
-      "title": "Investigators probe \u2018unknown substance\u2019 found at UK-US military base",
-      "summary": "Discovery of suspicious package at RAF Molesworth is the latest in a series of security incidents affecting British facilities shared with American armed forces",
-      "link": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 14,
-      "severity": "MEDIUM",
-      "regime": "GEO-SHOCK",
-      "tickers": [],
-      "regions": [
-        "UK",
-        "US"
-      ],
       "assets": [],
       "market_impact": {
         "bullish": [
@@ -134,254 +208,159 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-01T23:24:33.932849Z"
+      "published": "2026-12-01T23:29:59.457769Z"
     },
     {
-      "id": "cd8b7ce78056f6333fe686a8e1ea7b56",
-      "title": "US baseball faces shutdown as team owners push for player salary cap",
-      "summary": "Battle over the economics of Major League Baseball threatens to derail next year\u2019s season despite commercial resurgence",
-      "link": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
-      "source": "Financial Times",
+      "id": "a3fb931cf1254a85d74acb47b863aa29",
+      "title": "Production delays snag the US Army\u2019s new 120mm tank shell",
+      "summary": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
+      "link": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+      "source": "Defense News",
       "score": 12,
       "severity": "MEDIUM",
-      "regime": "AI",
+      "regime": "RATES",
       "tickers": [],
       "regions": [],
-      "assets": [
-        "AI"
-      ],
+      "assets": [],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:33.932898Z"
-    },
-    {
-      "id": "5446965a51a7de1cc9d64fc389fda6ef",
-      "title": "Europe can beat US and China in industrial AI race, says EU envoy - Financial Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc0xvVjVkTDNTazcwbGt0dGJBMWUzaDJSWWhpbk9EbzRoYlU1Q0U4Mk1rX1BHMWJYbUZoem1YQ2tXQkpndW1DWmtydC1VclY2Sm9fMXFnaTk4RUNqaktKTXBtUnhpc0lFWGFZOWF6QWdwYTZicnNQRHo?oc=5\" target=\"_blank\">Europe can beat US and China in industrial AI race, says EU envoy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc0xvVjVkTDNTazcwbGt0dGJBMWUzaDJSWWhpbk9EbzRoYlU1Q0U4Mk1rX1BHMWJYbUZoem1YQ2tXQkpndW1DWmtydC1VclY2Sm9fMXFnaTk4RUNqaktKTXBtUnhpc0lFWGFZOWF6QWdwYTZicnNQRHo?oc=5",
-      "source": "Google Macro",
-      "score": 11,
-      "severity": "MEDIUM",
-      "regime": "GEO-SHOCK",
-      "tickers": [
-        "EUR"
-      ],
-      "regions": [
-        "CHINA",
-        "EUROPE"
-      ],
-      "assets": [
-        "AI",
-        "FX"
-      ],
-      "market_impact": {
-        "bullish": [
-          "XAU",
-          "WTI",
           "DXY",
-          "DEFENSE"
+          "JPY"
         ],
         "bearish": [
+          "TLT",
           "SPY",
-          "QQQ",
-          "AIRLINES"
+          "QQQ"
         ]
       },
-      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-01T23:24:50.703060Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T23:30:13.661874Z"
     },
     {
-      "id": "7c65e404d4a08098b54da1b99ba08f6d",
-      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-      "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-      "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-      "source": "CNBC",
-      "score": 10,
-      "severity": "MEDIUM",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:35.184956Z"
-    },
-    {
-      "id": "6b6e7b65f7e3102036b660956cea7914",
-      "title": "US poised for sweeping overhaul of energy infrastructure development",
-      "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
-      "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 8,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:33.360427Z"
-    },
-    {
-      "id": "aeafbff6446d2b9cf26b7da6d1f6cff9",
-      "title": "US approves sweeping overhaul of energy infrastructure development",
-      "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
-      "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 8,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:33.658264Z"
-    },
-    {
-      "id": "d9e5d7a72b0f058064d2c922eb1ab94e",
-      "title": "Gold declines as firm dollar weighs; US jobs data in focus - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5\" target=\"_blank\">Gold declines as firm dollar weighs; US jobs data in focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
+      "id": "511c5af04dc06173d587b2ca8a13836a",
+      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027 - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOVldGUWxUUXlNdnpRZUI5TFhESDA0RmJSMlU3ZjVuZWdwRk5ndmcwenJHR0I1SmZCNGQzSDBOX1dxZkI5MldfUFpyZ0U5Zklfc0ZtRGIxSmJZV2J0RFRDUDFUX2lxX3hNX2JObmNRLUo0YnpTamRoUUg1NlpkSWlVbnlvRzJVSkJwVlBGbU5RLTFPc0N6RE9CVTlfQUdlU1FleUNUcVNiSVZsTzAybUVpY1dMTQ?oc=5\" target=\"_blank\">Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVldGUWxUUXlNdnpRZUI5TFhESDA0RmJSMlU3ZjVuZWdwRk5ndmcwenJHR0I1SmZCNGQzSDBOX1dxZkI5MldfUFpyZ0U5Zklfc0ZtRGIxSmJZV2J0RFRDUDFUX2lxX3hNX2JObmNRLUo0YnpTamRoUUg1NlpkSWlVbnlvRzJVSkJwVlBGbU5RLTFPc0N6RE9CVTlfQUdlU1FleUNUcVNiSVZsTzAybUVpY1dMTQ?oc=5",
       "source": "Google Macro",
       "score": 7,
       "severity": "LOW",
-      "regime": "COMMODITIES",
-      "tickers": [
-        "DXY",
-        "XAU"
-      ],
-      "regions": [],
-      "assets": [
-        "COMMODITIES"
-      ],
-      "market_impact": {
-        "bullish": [
-          "WTI",
-          "XAU",
-          "MINERS"
-        ],
-        "bearish": [
-          "AIRLINES",
-          "TRANSPORT"
-        ]
-      },
-      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
-      "published": "2026-12-01T23:24:50.155041Z"
-    },
-    {
-      "id": "5709dd1f6ce6574692ca462522ade347",
-      "title": "The mysterious downfall of Shanghai\u2019s party boss - Financial Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxTdi1oMkExai1pQkNUbUpNN0xjRHBPQjlrRzZGNXBRbGNVdU9LWk55em9EeHJTWVJZNmNJNFJjMXdqQURfWHdUZC0yakJIUENzUmd1RVZoaUx3T2k5LWZCRm9hQTJ2cmhoNDhCc19lbFM0RGVIYnBGaFZyNXZMeGcydjU?oc=5\" target=\"_blank\">The mysterious downfall of Shanghai\u2019s party boss</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxTdi1oMkExai1pQkNUbUpNN0xjRHBPQjlrRzZGNXBRbGNVdU9LWk55em9EeHJTWVJZNmNJNFJjMXdqQURfWHdUZC0yakJIUENzUmd1RVZoaUx3T2k5LWZCRm9hQTJ2cmhoNDhCc19lbFM0RGVIYnBGaFZyNXZMeGcydjU?oc=5",
-      "source": "Google Macro",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
+      "regime": "RATES",
       "tickers": [],
       "regions": [],
-      "assets": [
-        "AI"
-      ],
+      "assets": [],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "DXY",
+          "JPY"
         ],
-        "bearish": []
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:50.703140Z"
-    },
-    {
-      "id": "5ea31565bba88e546a9ddbd205ab3bf6",
-      "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 December)",
-      "summary": "European Commission Factsheet Brussels, 01 Dec 2026   Entry into force or application of EU legislation - Key milestones (1 - 31 December)  Entry into force or application of EU legislation - Key milestones (1 - ...",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2640",
-      "source": "European Commission",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
-      "tickers": [
-        "EUR"
-      ],
-      "regions": [
-        "EUROPE"
-      ],
-      "assets": [
-        "FX"
-      ],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:40.534997Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T23:30:16.865451Z"
     }
   ],
   "alerts": [
     {
-      "id": "d5cd4b9dd63a58995cab8a85569c80f9",
-      "title": "Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap",
-      "summary": "Asian stocks were poised to extend their longest winning streak since September as a rally in US semiconductor shares bolstered confidence in the artificial intelligence trade, prompting investors to shift away from bonds.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg",
-      "score": 31,
-      "severity": "CRITICAL",
-      "regime": "AI",
-      "tickers": [
-        "JPY"
-      ],
+      "id": "afd5aa6bc66c7082d20439cc81a8469d",
+      "title": "BOJ officials said to see high chance of December hike",
+      "summary": "The latest pricing in overnight index swaps imply investors see a roughly 93% probability of a rate hike at the upcoming BOJ gathering.",
+      "link": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/",
+      "source": "Japan Times",
+      "score": 22,
+      "severity": "HIGH",
+      "regime": "RATES",
+      "tickers": [],
       "regions": [],
       "assets": [
-        "AI",
-        "EQUITIES",
-        "FX"
+        "AI"
       ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "DXY",
+          "JPY"
         ],
-        "bearish": []
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:31.575464Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T23:30:09.614036Z"
     },
     {
-      "id": "e3e0d851cf8cffe69ad74ef8e926675d",
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp\" /></p><p>Bitcoin slipped below $61,000 at Tuesday\u2019s Wall Street open as Israel denied seeking US approval to strike Iran.</p>",
-      "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "CoinTelegraph",
-      "score": 30,
-      "severity": "CRITICAL",
-      "regime": "GEO-SHOCK",
-      "tickers": [
-        "BTC",
-        "WTI"
-      ],
-      "regions": [
-        "MIDDLE_EAST"
-      ],
+      "id": "ba6fcfcc28ae99bf967268127fc943b8",
+      "title": "Chile Central Bank Governor Will Quit Board in February",
+      "summary": "Chile Central Bank Chief Rosanna Costa said she will leave the board in February, giving President Jos\u00e9 Antonio Kast the chance to appoint a new top policymaker as the economy struggles with a downturn and renewed inflation pressures.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
+      "source": "Bloomberg",
+      "score": 20,
+      "severity": "HIGH",
+      "regime": "INFLATION",
+      "tickers": [],
+      "regions": [],
       "assets": [
-        "COMMODITIES",
-        "CRYPTO"
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "COMMODITIES"
+        ],
+        "bearish": [
+          "BONDS",
+          "GROWTH"
+        ]
+      },
+      "why_it_matters": "Inflation expectations impacting rate path, bonds and global risk assets.",
+      "published": "2026-12-01T23:29:55.439336Z"
+    },
+    {
+      "id": "0001e7789cd1ec8aadf66a93be49f426",
+      "title": "Warren Buffett dies at 96",
+      "summary": "Death of former Berkshire Hathaway chief and legendary investor marks end of an era for the conglomerate",
+      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 18,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T23:29:57.612652Z"
+    },
+    {
+      "id": "c5289855df65dedea3c3909819fcb2c5",
+      "title": "Big tech targets the legal market as Amazon launches AI tools for contract work",
+      "summary": "<p> <img alt=\"Amazon Web Services is the latest tech firm to roll out an AI tool\" src=\"https://www.cityam.com/wp-content/uploads/2025/05/Amazon-11-24_747-e1746606011113.jpg?w=1200\" /> </p>Amazon Web Services (AWS)&#8217;s rollout of new legal AI agents marks a major shift in how law is practised, and could soon trigger a surge in litigation, warned one AI-native law firm founder. On Monday, AWS, a cloud computing platform that allows businesses and government organisations to run applications without buying physical hardware, said it <a href=\"https://www.cityam.com/big-tech-targets-the-legal-market-as-amazon-launches-ai-tools-for-contract-work/\">[...]</a>",
+      "link": "https://www.cityam.com/big-tech-targets-the-legal-market-as-amazon-launches-ai-tools-for-contract-work/",
+      "source": "CityAM",
+      "score": 15,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
       ],
       "market_impact": {
         "bullish": [
@@ -397,51 +376,76 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-01T23:24:48.186354Z"
+      "published": "2026-12-01T23:30:07.643318Z"
     },
     {
-      "id": "fda2e9d3c45c8afb3625d1edb53358ce",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nvidia CEO faces closed-door congressional panel over China security concerns\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S78PQAHTYMQB8J5TA37HT3/hinew-us-government.png\" /></p><p>Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset.</p>",
-      "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "46948e55ec320287a6e445b63e9fc499",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Warren Buffett, billionaire investor and Berkshire icon, dies at 96\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SY3M9X109BKKNTB24XM8S0/buffett2.jpg\" /></p><p>Buffett was a titan of finance and was worth $144 billion when he retired earlier in the year, according to Forbes. </p>",
+      "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "CoinTelegraph",
-      "score": 18,
+      "score": 15,
       "severity": "HIGH",
-      "regime": "AI",
-      "tickers": [
-        "NVDA"
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
       ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-01T23:30:15.348246Z"
+    },
+    {
+      "id": "d7171917670b0d2145080ace6ffdc411",
+      "title": "Empower CEO on Integrating Private Assets Into 401KS",
+      "summary": "Empower CEO Ed Murphy, whose company has about $2.3 trillion in assets under administration, discusses how retirement investing is changing. Murphy discusses the growing complexity of planning for retirement and the traditional approach of shifting investments as people age. He speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/empower-ceo-on-integrating-private-assets-into-401ks-video",
+      "source": "Bloomberg",
+      "score": 13,
+      "severity": "MEDIUM",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-01T23:29:55.439423Z"
+    },
+    {
+      "id": "de25d66a296f2a8fcf0ef8c83bdb8970",
+      "title": "North Korea\u2019s Kim Jong Un holds talks with China\u2019s Xi in historic state visit",
+      "summary": "Kim Jong Un met Xi Jinping in Beijing on his first state visit to China, the first by a North Korean leader since Kim Il Sung\u2019s 1982 trip.",
+      "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+      "source": "CNBC",
+      "score": 12,
+      "severity": "MEDIUM",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
       "regions": [
         "CHINA"
       ],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:48.186276Z"
-    },
-    {
-      "id": "746137c67e095f9baaad3a3e94b30e1b",
-      "title": "Investigators probe \u2018unknown substance\u2019 found at UK-US military base",
-      "summary": "Discovery of suspicious package at RAF Molesworth is the latest in a series of security incidents affecting British facilities shared with American armed forces",
-      "link": "https://www.ft.com/content/d7efe0f5-1c48-4be9-a1b0-90378bf705b5?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 14,
-      "severity": "MEDIUM",
-      "regime": "GEO-SHOCK",
-      "tickers": [],
-      "regions": [
-        "UK",
-        "US"
-      ],
       "assets": [],
       "market_impact": {
         "bullish": [
@@ -457,241 +461,59 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-01T23:24:33.932849Z"
+      "published": "2026-12-01T23:29:59.457769Z"
     },
     {
-      "id": "cd8b7ce78056f6333fe686a8e1ea7b56",
-      "title": "US baseball faces shutdown as team owners push for player salary cap",
-      "summary": "Battle over the economics of Major League Baseball threatens to derail next year\u2019s season despite commercial resurgence",
-      "link": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
-      "source": "Financial Times",
+      "id": "a3fb931cf1254a85d74acb47b863aa29",
+      "title": "Production delays snag the US Army\u2019s new 120mm tank shell",
+      "summary": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
+      "link": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+      "source": "Defense News",
       "score": 12,
       "severity": "MEDIUM",
-      "regime": "AI",
+      "regime": "RATES",
       "tickers": [],
       "regions": [],
-      "assets": [
-        "AI"
-      ],
+      "assets": [],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:33.932898Z"
-    },
-    {
-      "id": "5446965a51a7de1cc9d64fc389fda6ef",
-      "title": "Europe can beat US and China in industrial AI race, says EU envoy - Financial Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc0xvVjVkTDNTazcwbGt0dGJBMWUzaDJSWWhpbk9EbzRoYlU1Q0U4Mk1rX1BHMWJYbUZoem1YQ2tXQkpndW1DWmtydC1VclY2Sm9fMXFnaTk4RUNqaktKTXBtUnhpc0lFWGFZOWF6QWdwYTZicnNQRHo?oc=5\" target=\"_blank\">Europe can beat US and China in industrial AI race, says EU envoy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEtYTS1IS25Jb1Bqc0xvVjVkTDNTazcwbGt0dGJBMWUzaDJSWWhpbk9EbzRoYlU1Q0U4Mk1rX1BHMWJYbUZoem1YQ2tXQkpndW1DWmtydC1VclY2Sm9fMXFnaTk4RUNqaktKTXBtUnhpc0lFWGFZOWF6QWdwYTZicnNQRHo?oc=5",
-      "source": "Google Macro",
-      "score": 11,
-      "severity": "MEDIUM",
-      "regime": "GEO-SHOCK",
-      "tickers": [
-        "EUR"
-      ],
-      "regions": [
-        "CHINA",
-        "EUROPE"
-      ],
-      "assets": [
-        "AI",
-        "FX"
-      ],
-      "market_impact": {
-        "bullish": [
-          "XAU",
-          "WTI",
           "DXY",
-          "DEFENSE"
+          "JPY"
         ],
         "bearish": [
+          "TLT",
           "SPY",
-          "QQQ",
-          "AIRLINES"
+          "QQQ"
         ]
       },
-      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-01T23:24:50.703060Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T23:30:13.661874Z"
     },
     {
-      "id": "7c65e404d4a08098b54da1b99ba08f6d",
-      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-      "summary": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-      "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-      "source": "CNBC",
-      "score": 10,
-      "severity": "MEDIUM",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:35.184956Z"
-    },
-    {
-      "id": "6b6e7b65f7e3102036b660956cea7914",
-      "title": "US poised for sweeping overhaul of energy infrastructure development",
-      "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
-      "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 8,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:33.360427Z"
-    },
-    {
-      "id": "aeafbff6446d2b9cf26b7da6d1f6cff9",
-      "title": "US approves sweeping overhaul of energy infrastructure development",
-      "summary": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
-      "link": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 8,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:33.658264Z"
-    },
-    {
-      "id": "d9e5d7a72b0f058064d2c922eb1ab94e",
-      "title": "Gold declines as firm dollar weighs; US jobs data in focus - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5\" target=\"_blank\">Gold declines as firm dollar weighs; US jobs data in focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5",
+      "id": "511c5af04dc06173d587b2ca8a13836a",
+      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027 - Bloomberg.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOVldGUWxUUXlNdnpRZUI5TFhESDA0RmJSMlU3ZjVuZWdwRk5ndmcwenJHR0I1SmZCNGQzSDBOX1dxZkI5MldfUFpyZ0U5Zklfc0ZtRGIxSmJZV2J0RFRDUDFUX2lxX3hNX2JObmNRLUo0YnpTamRoUUg1NlpkSWlVbnlvRzJVSkJwVlBGbU5RLTFPc0N6RE9CVTlfQUdlU1FleUNUcVNiSVZsTzAybUVpY1dMTQ?oc=5\" target=\"_blank\">Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVldGUWxUUXlNdnpRZUI5TFhESDA0RmJSMlU3ZjVuZWdwRk5ndmcwenJHR0I1SmZCNGQzSDBOX1dxZkI5MldfUFpyZ0U5Zklfc0ZtRGIxSmJZV2J0RFRDUDFUX2lxX3hNX2JObmNRLUo0YnpTamRoUUg1NlpkSWlVbnlvRzJVSkJwVlBGbU5RLTFPc0N6RE9CVTlfQUdlU1FleUNUcVNiSVZsTzAybUVpY1dMTQ?oc=5",
       "source": "Google Macro",
       "score": 7,
       "severity": "LOW",
-      "regime": "COMMODITIES",
-      "tickers": [
-        "DXY",
-        "XAU"
-      ],
+      "regime": "RATES",
+      "tickers": [],
       "regions": [],
-      "assets": [
-        "COMMODITIES"
-      ],
+      "assets": [],
       "market_impact": {
         "bullish": [
-          "WTI",
-          "XAU",
-          "MINERS"
+          "DXY",
+          "JPY"
         ],
         "bearish": [
-          "AIRLINES",
-          "TRANSPORT"
+          "TLT",
+          "SPY",
+          "QQQ"
         ]
       },
-      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
-      "published": "2026-12-01T23:24:50.155041Z"
-    },
-    {
-      "id": "5709dd1f6ce6574692ca462522ade347",
-      "title": "The mysterious downfall of Shanghai\u2019s party boss - Financial Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxTdi1oMkExai1pQkNUbUpNN0xjRHBPQjlrRzZGNXBRbGNVdU9LWk55em9EeHJTWVJZNmNJNFJjMXdqQURfWHdUZC0yakJIUENzUmd1RVZoaUx3T2k5LWZCRm9hQTJ2cmhoNDhCc19lbFM0RGVIYnBGaFZyNXZMeGcydjU?oc=5\" target=\"_blank\">The mysterious downfall of Shanghai\u2019s party boss</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGxTdi1oMkExai1pQkNUbUpNN0xjRHBPQjlrRzZGNXBRbGNVdU9LWk55em9EeHJTWVJZNmNJNFJjMXdqQURfWHdUZC0yakJIUENzUmd1RVZoaUx3T2k5LWZCRm9hQTJ2cmhoNDhCc19lbFM0RGVIYnBGaFZyNXZMeGcydjU?oc=5",
-      "source": "Google Macro",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "AI"
-      ],
-      "market_impact": {
-        "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
-        ],
-        "bearish": []
-      },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-01T23:24:50.703140Z"
-    },
-    {
-      "id": "5ea31565bba88e546a9ddbd205ab3bf6",
-      "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 December)",
-      "summary": "European Commission Factsheet Brussels, 01 Dec 2026   Entry into force or application of EU legislation - Key milestones (1 - 31 December)  Entry into force or application of EU legislation - Key milestones (1 - ...",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2640",
-      "source": "European Commission",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
-      "tickers": [
-        "EUR"
-      ],
-      "regions": [
-        "EUROPE"
-      ],
-      "assets": [
-        "FX"
-      ],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:40.534997Z"
-    },
-    {
-      "id": "bff44d032d47f61d88c3915f965848d9",
-      "title": "U.S. Stocks Rise as Tech Stocks Keep Moving Higher - WSJ",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5\" target=\"_blank\">U.S. Stocks Rise as Tech Stocks Keep Moving Higher</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5",
-      "source": "Google Macro",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [],
-      "assets": [
-        "EQUITIES"
-      ],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:51.270120Z"
-    },
-    {
-      "id": "74f53fd142c212dbff9bb8b7274ba4e8",
-      "title": "December has historically been a strong month for stocks. That may not save Wall Street this time - CNBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9lNG4yUkpRRHYxYV9VeEVmQlYtTnZJV21zY01SSTFlTDdXekZULU03NzZEa3JiNnBrV2RUc05TYlVPcG92cTdPbWc2WkRJaV9tN1ItcXdtYWVYX2xaTEl5SktpcUZCMWFoUGRLUDlCbEtHZw?oc=5\" target=\"_blank\">December has historically been a strong month for stocks. That may not save Wall Street this time</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lNG4yUkpRRHYxYV9VeEVmQlYtTnZJV21zY01SSTFlTDdXekZULU03NzZEa3JiNnBrV2RUc05TYlVPcG92cTdPbWc2WkRJaV9tN1ItcXdtYWVYX2xaTEl5SktpcUZCMWFoUGRLUDlCbEtHZw?oc=5",
-      "source": "Google Macro",
-      "score": 1,
-      "severity": "LOW",
-      "regime": "GENERAL",
-      "tickers": [],
-      "regions": [
-        "UK"
-      ],
-      "assets": [
-        "EQUITIES"
-      ],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-01T23:24:51.811464Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-01T23:30:16.865451Z"
     }
   ]
 }
