@@ -1,27 +1,90 @@
 {
   "terminal": "Institutional Macro Terminal",
-  "generated_at": "2026-12-02T00:09:15.879190Z",
+  "generated_at": "2026-12-02T00:14:26.188929Z",
   "market_regime": {
-    "regime": "GEO-SHOCK",
-    "dominant_driver": "GEO-SHOCK",
+    "regime": "RATES",
+    "dominant_driver": "RATES",
     "secondary_driver": "GENERAL",
     "signal_density": "LOW",
-    "critical_alerts": 0,
-    "high_alerts": 1,
-    "last_updated": "2026-12-02T00:09:15.879202Z"
+    "critical_alerts": 1,
+    "high_alerts": 2,
+    "last_updated": "2026-12-02T00:14:26.188942Z"
   },
   "top_signals": [
     {
-      "id": "57da1e3e5e5f417bf7d81e9cc80c0e54",
-      "title": "Warren Buffett, America\u2019s legendary investor, dies at 96",
-      "summary": "Death of \u2018Oracle of Omaha\u2019 marks end of an era for Berkshire Hathaway",
-      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 18,
+      "id": "fed2d5055697181ba635b6185f0a0d79",
+      "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
+      "summary": "Gold held losses as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
+      "source": "Bloomberg",
+      "score": 33,
+      "severity": "CRITICAL",
+      "regime": "RATES",
+      "tickers": [
+        "DXY",
+        "TLT",
+        "XAU"
+      ],
+      "regions": [],
+      "assets": [
+        "COMMODITIES",
+        "RATES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "DXY",
+          "JPY"
+        ],
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
+      },
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-02T00:14:04.649845Z"
+    },
+    {
+      "id": "a770bfedc1982a69405165d7b8ad1b3d",
+      "title": "Reflecting on Warren Buffett\u2019s Investing Legacy",
+      "summary": "Bloomberg's Sunny Bangia discusses Warren Buffett's legacy and says Warren Buffett inspired investors worldwide as both an investing icon and a mentor. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/reflecting-on-warren-buffett-s-investing-legacy-video",
+      "source": "Bloomberg",
+      "score": 19,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T00:14:04.649797Z"
+    },
+    {
+      "id": "632c1cf881578684276343ebe9cce9a6",
+      "title": "US warns American companies of \u2018heightened\u2019 business risks in China - Financial Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkpvYjRBMnU1YnZkdFhnYkQtU2ZiOUlfcW5fWHBxUGc3Vm5ZTDVnaEFRNUVfTTBNXzRNREV2VUZ0VThxemlwUHNmOTJYZzFMN3FYVktTUFpRcTBaOHd0NlF1ZHhNWnBYNTdzUXZnWW1vVDhXUlNXQmNkdDB6N0tHUUUzLS0?oc=5\" target=\"_blank\">US warns American companies of \u2018heightened\u2019 business risks in China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkpvYjRBMnU1YnZkdFhnYkQtU2ZiOUlfcW5fWHBxUGc3Vm5ZTDVnaEFRNUVfTTBNXzRNREV2VUZ0VThxemlwUHNmOTJYZzFMN3FYVktTUFpRcTBaOHd0NlF1ZHhNWnBYNTdzUXZnWW1vVDhXUlNXQmNkdDB6N0tHUUUzLS0?oc=5",
+      "source": "Google Macro",
+      "score": 17,
       "severity": "HIGH",
       "regime": "GEO-SHOCK",
       "tickers": [],
       "regions": [
+        "CHINA",
+        "UK",
         "US"
       ],
       "assets": [],
@@ -39,21 +102,112 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-02T00:08:52.560409Z"
+      "published": "2026-12-02T00:14:24.987672Z"
+    },
+    {
+      "id": "1fb545b50101495407b08a56c61f34c5",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "source": "BleepingComputer",
+      "score": 11,
+      "severity": "MEDIUM",
+      "regime": "RATES",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "DXY",
+          "JPY"
+        ],
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
+      },
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-02T00:14:22.374636Z"
     }
   ],
   "alerts": [
     {
-      "id": "57da1e3e5e5f417bf7d81e9cc80c0e54",
-      "title": "Warren Buffett, America\u2019s legendary investor, dies at 96",
-      "summary": "Death of \u2018Oracle of Omaha\u2019 marks end of an era for Berkshire Hathaway",
-      "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "score": 18,
+      "id": "fed2d5055697181ba635b6185f0a0d79",
+      "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
+      "summary": "Gold held losses as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
+      "source": "Bloomberg",
+      "score": 33,
+      "severity": "CRITICAL",
+      "regime": "RATES",
+      "tickers": [
+        "DXY",
+        "TLT",
+        "XAU"
+      ],
+      "regions": [],
+      "assets": [
+        "COMMODITIES",
+        "RATES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "DXY",
+          "JPY"
+        ],
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
+      },
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-02T00:14:04.649845Z"
+    },
+    {
+      "id": "a770bfedc1982a69405165d7b8ad1b3d",
+      "title": "Reflecting on Warren Buffett\u2019s Investing Legacy",
+      "summary": "Bloomberg's Sunny Bangia discusses Warren Buffett's legacy and says Warren Buffett inspired investors worldwide as both an investing icon and a mentor. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/reflecting-on-warren-buffett-s-investing-legacy-video",
+      "source": "Bloomberg",
+      "score": 19,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T00:14:04.649797Z"
+    },
+    {
+      "id": "632c1cf881578684276343ebe9cce9a6",
+      "title": "US warns American companies of \u2018heightened\u2019 business risks in China - Financial Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkpvYjRBMnU1YnZkdFhnYkQtU2ZiOUlfcW5fWHBxUGc3Vm5ZTDVnaEFRNUVfTTBNXzRNREV2VUZ0VThxemlwUHNmOTJYZzFMN3FYVktTUFpRcTBaOHd0NlF1ZHhNWnBYNTdzUXZnWW1vVDhXUlNXQmNkdDB6N0tHUUUzLS0?oc=5\" target=\"_blank\">US warns American companies of \u2018heightened\u2019 business risks in China</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkpvYjRBMnU1YnZkdFhnYkQtU2ZiOUlfcW5fWHBxUGc3Vm5ZTDVnaEFRNUVfTTBNXzRNREV2VUZ0VThxemlwUHNmOTJYZzFMN3FYVktTUFpRcTBaOHd0NlF1ZHhNWnBYNTdzUXZnWW1vVDhXUlNXQmNkdDB6N0tHUUUzLS0?oc=5",
+      "source": "Google Macro",
+      "score": 17,
       "severity": "HIGH",
       "regime": "GEO-SHOCK",
       "tickers": [],
       "regions": [
+        "CHINA",
+        "UK",
         "US"
       ],
       "assets": [],
@@ -71,7 +225,35 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-02T00:08:52.560409Z"
+      "published": "2026-12-02T00:14:24.987672Z"
+    },
+    {
+      "id": "1fb545b50101495407b08a56c61f34c5",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "source": "BleepingComputer",
+      "score": 11,
+      "severity": "MEDIUM",
+      "regime": "RATES",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "DXY",
+          "JPY"
+        ],
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
+      },
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-02T00:14:22.374636Z"
     }
   ]
 }
