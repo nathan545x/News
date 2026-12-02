@@ -1,83 +1,433 @@
 {
   "terminal": "Institutional Macro Terminal",
-  "generated_at": "2026-12-02T21:25:12.466427Z",
+  "generated_at": "2026-12-02T21:30:51.252950Z",
   "market_regime": {
-    "regime": "RATES",
-    "dominant_driver": "RATES",
+    "regime": "AI",
+    "dominant_driver": "AI",
     "secondary_driver": "GENERAL",
     "signal_density": "LOW",
     "critical_alerts": 0,
-    "high_alerts": 1,
-    "last_updated": "2026-12-02T21:25:12.466438Z"
+    "high_alerts": 2,
+    "last_updated": "2026-12-02T21:30:51.252964Z"
   },
   "top_signals": [
     {
-      "id": "14666b682d0d278f63739db55af7805f",
-      "title": "Yen Slide Eases on Report of Planned Bessent, Katayama Talks",
-      "summary": "The yen\u2019s slide past 160 per dollar is testing Japanese authorities\u2019 tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week\u2019s Federal Reserve decision.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
+      "id": "e3e7dd547208418118e99e26c1c54bc0",
+      "title": "S&P 500 Muted as Nvidia\u2019s Huang Triggers Rotation Out of Tech",
+      "summary": "US stocks were mixed on Wednesday as a recovery in the artificial intelligence trade stalled and investors flocked to other sectors.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
       "source": "Bloomberg",
-      "score": 22,
+      "score": 21,
       "severity": "HIGH",
-      "regime": "RATES",
+      "regime": "AI",
       "tickers": [
-        "DXY",
-        "JPY"
+        "NVDA",
+        "SPY"
       ],
-      "regions": [
-        "JAPAN"
-      ],
+      "regions": [],
       "assets": [
-        "FX"
+        "EQUITIES"
       ],
       "market_impact": {
         "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T21:29:55.903424Z"
+    },
+    {
+      "id": "69c9c4510f5bb88e53da4e56d14747f4",
+      "title": "Two Oil Tankers Hit Sea Mines in Hormuz, Iran Says",
+      "summary": "Two oil tankers exploded and caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, one near Oman's port of Khasab and the other in the eastern part of the waterway, Iran's Revolutionary Guards navy said.Wednesday's statement followed an announcement by the Guards that three",
+      "link": "https://www.marinelink.com/news/two-oil-tankers-hit-sea-mines-hormuz-iran-544701",
+      "source": "MarineLink",
+      "score": 21,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [
+        "WTI"
+      ],
+      "regions": [
+        "MIDDLE_EAST"
+      ],
+      "assets": [
+        "AI",
+        "COMMODITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
           "DXY",
-          "JPY"
+          "DEFENSE"
         ],
         "bearish": [
-          "TLT",
           "SPY",
-          "QQQ"
+          "QQQ",
+          "AIRLINES"
         ]
       },
-      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
-      "published": "2026-12-02T21:24:50.314799Z"
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T21:30:44.242078Z"
+    },
+    {
+      "id": "4e569f3ea16652c4358a90baeeec2c25",
+      "title": "Gold gains as soft jobs data eases higher-for-longer rates outlook - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5\" target=\"_blank\">Gold gains as soft jobs data eases higher-for-longer rates outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+      "source": "Google Macro",
+      "score": 11,
+      "severity": "MEDIUM",
+      "regime": "COMMODITIES",
+      "tickers": [
+        "XAU"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "assets": [
+        "AI",
+        "COMMODITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "WTI",
+          "XAU",
+          "MINERS"
+        ],
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
+      },
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-12-02T21:30:49.426857Z"
+    },
+    {
+      "id": "c14a27b24f17ba37e9fd1c0ed24d3d95",
+      "title": "Infrastructure Pipeline includes \u00a373 bn more investment supporting skills, jobs and growth",
+      "summary": "Update adds additional information on energy projects, regional investment plans and a new workforce demand estimate, increasing its value for strategic planning",
+      "link": "https://www.gov.uk/government/news/infrastructure-pipeline-includes-73-bn-more-investment-supporting-skills-jobs-and-growth",
+      "source": "HM Treasury",
+      "score": 10,
+      "severity": "MEDIUM",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {},
+      "why_it_matters": "Macro-sensitive market development.",
+      "published": "2026-12-02T21:30:16.015663Z"
+    },
+    {
+      "id": "d3d2beacbc375e538f1749c5dcfc2080",
+      "title": "Japan blue chips lost in translation as 10% make English reporting errors",
+      "summary": "",
+      "link": "https://asia.nikkei.com/business/markets/equities/japan-blue-chips-lost-in-translation-as-10-make-english-reporting-errors",
+      "source": "Nikkei Asia",
+      "score": 7,
+      "severity": "LOW",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [
+        "JAPAN"
+      ],
+      "assets": [],
+      "market_impact": {},
+      "why_it_matters": "Macro-sensitive market development.",
+      "published": "2026-12-02T21:30:28.370337Z"
+    },
+    {
+      "id": "ccf1be8aad6fc9fba2297aff6247f91e",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "KrebsOnSecurity",
+      "score": 6,
+      "severity": "LOW",
+      "regime": "COMMODITIES",
+      "tickers": [],
+      "regions": [
+        "US"
+      ],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "WTI",
+          "XAU",
+          "MINERS"
+        ],
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
+      },
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-12-02T21:30:47.707053Z"
+    },
+    {
+      "id": "a732b5961abffb1cd26e09cfb6ccaf7d",
+      "title": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+      "summary": "Tom Lee, cofounder of Fundstrat and chairman of Bitmine, now holds roughly $10.3 million worth of BMNR common stock.",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
+      "source": "The Block",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T21:30:47.232869Z"
+    },
+    {
+      "id": "f93e1030f557fb4569f57688948a2321",
+      "title": "Flock announces major staff reduction amid ongoing backlash",
+      "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+      "link": "https://therecord.media/flock-safety-cameras-layoffs",
+      "source": "The Record",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T21:30:47.921569Z"
     }
   ],
   "alerts": [
     {
-      "id": "14666b682d0d278f63739db55af7805f",
-      "title": "Yen Slide Eases on Report of Planned Bessent, Katayama Talks",
-      "summary": "The yen\u2019s slide past 160 per dollar is testing Japanese authorities\u2019 tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week\u2019s Federal Reserve decision.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
+      "id": "e3e7dd547208418118e99e26c1c54bc0",
+      "title": "S&P 500 Muted as Nvidia\u2019s Huang Triggers Rotation Out of Tech",
+      "summary": "US stocks were mixed on Wednesday as a recovery in the artificial intelligence trade stalled and investors flocked to other sectors.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
       "source": "Bloomberg",
-      "score": 22,
+      "score": 21,
       "severity": "HIGH",
-      "regime": "RATES",
+      "regime": "AI",
       "tickers": [
-        "DXY",
-        "JPY"
+        "NVDA",
+        "SPY"
       ],
-      "regions": [
-        "JAPAN"
-      ],
+      "regions": [],
       "assets": [
-        "FX"
+        "EQUITIES"
       ],
       "market_impact": {
         "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T21:29:55.903424Z"
+    },
+    {
+      "id": "69c9c4510f5bb88e53da4e56d14747f4",
+      "title": "Two Oil Tankers Hit Sea Mines in Hormuz, Iran Says",
+      "summary": "Two oil tankers exploded and caught fire after striking sea mines in the Strait of Hormuz on Tuesday night, one near Oman's port of Khasab and the other in the eastern part of the waterway, Iran's Revolutionary Guards navy said.Wednesday's statement followed an announcement by the Guards that three",
+      "link": "https://www.marinelink.com/news/two-oil-tankers-hit-sea-mines-hormuz-iran-544701",
+      "source": "MarineLink",
+      "score": 21,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [
+        "WTI"
+      ],
+      "regions": [
+        "MIDDLE_EAST"
+      ],
+      "assets": [
+        "AI",
+        "COMMODITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
           "DXY",
-          "JPY"
+          "DEFENSE"
         ],
         "bearish": [
-          "TLT",
           "SPY",
-          "QQQ"
+          "QQQ",
+          "AIRLINES"
         ]
       },
-      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
-      "published": "2026-12-02T21:24:50.314799Z"
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T21:30:44.242078Z"
+    },
+    {
+      "id": "4e569f3ea16652c4358a90baeeec2c25",
+      "title": "Gold gains as soft jobs data eases higher-for-longer rates outlook - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5\" target=\"_blank\">Gold gains as soft jobs data eases higher-for-longer rates outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+      "source": "Google Macro",
+      "score": 11,
+      "severity": "MEDIUM",
+      "regime": "COMMODITIES",
+      "tickers": [
+        "XAU"
+      ],
+      "regions": [
+        "UK"
+      ],
+      "assets": [
+        "AI",
+        "COMMODITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "WTI",
+          "XAU",
+          "MINERS"
+        ],
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
+      },
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-12-02T21:30:49.426857Z"
+    },
+    {
+      "id": "c14a27b24f17ba37e9fd1c0ed24d3d95",
+      "title": "Infrastructure Pipeline includes \u00a373 bn more investment supporting skills, jobs and growth",
+      "summary": "Update adds additional information on energy projects, regional investment plans and a new workforce demand estimate, increasing its value for strategic planning",
+      "link": "https://www.gov.uk/government/news/infrastructure-pipeline-includes-73-bn-more-investment-supporting-skills-jobs-and-growth",
+      "source": "HM Treasury",
+      "score": 10,
+      "severity": "MEDIUM",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [],
+      "assets": [],
+      "market_impact": {},
+      "why_it_matters": "Macro-sensitive market development.",
+      "published": "2026-12-02T21:30:16.015663Z"
+    },
+    {
+      "id": "d3d2beacbc375e538f1749c5dcfc2080",
+      "title": "Japan blue chips lost in translation as 10% make English reporting errors",
+      "summary": "",
+      "link": "https://asia.nikkei.com/business/markets/equities/japan-blue-chips-lost-in-translation-as-10-make-english-reporting-errors",
+      "source": "Nikkei Asia",
+      "score": 7,
+      "severity": "LOW",
+      "regime": "GENERAL",
+      "tickers": [],
+      "regions": [
+        "JAPAN"
+      ],
+      "assets": [],
+      "market_impact": {},
+      "why_it_matters": "Macro-sensitive market development.",
+      "published": "2026-12-02T21:30:28.370337Z"
+    },
+    {
+      "id": "ccf1be8aad6fc9fba2297aff6247f91e",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "KrebsOnSecurity",
+      "score": 6,
+      "severity": "LOW",
+      "regime": "COMMODITIES",
+      "tickers": [],
+      "regions": [
+        "US"
+      ],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "WTI",
+          "XAU",
+          "MINERS"
+        ],
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
+      },
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-12-02T21:30:47.707053Z"
+    },
+    {
+      "id": "a732b5961abffb1cd26e09cfb6ccaf7d",
+      "title": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+      "summary": "Tom Lee, cofounder of Fundstrat and chairman of Bitmine, now holds roughly $10.3 million worth of BMNR common stock.",
+      "link": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
+      "source": "The Block",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T21:30:47.232869Z"
+    },
+    {
+      "id": "f93e1030f557fb4569f57688948a2321",
+      "title": "Flock announces major staff reduction amid ongoing backlash",
+      "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+      "link": "https://therecord.media/flock-safety-cameras-layoffs",
+      "source": "The Record",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T21:30:47.921569Z"
     }
   ]
 }
