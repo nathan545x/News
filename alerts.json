@@ -1,61 +1,115 @@
 {
   "terminal": "Institutional Macro Terminal",
-  "generated_at": "2026-12-02T03:06:26.571332Z",
+  "generated_at": "2026-12-02T03:13:23.270798Z",
   "market_regime": {
-    "regime": "RATES",
-    "dominant_driver": "RATES",
+    "regime": "GEO-SHOCK",
+    "dominant_driver": "GEO-SHOCK",
     "secondary_driver": "GENERAL",
     "signal_density": "LOW",
-    "critical_alerts": 0,
-    "high_alerts": 2,
-    "last_updated": "2026-12-02T03:06:26.571346Z"
+    "critical_alerts": 2,
+    "high_alerts": 3,
+    "last_updated": "2026-12-02T03:13:23.270810Z"
   },
   "top_signals": [
     {
-      "id": "2ff8b0873ec87b7021a83156b1af266f",
-      "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
-      "summary": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-      "source": "Bloomberg",
-      "score": 21,
-      "severity": "HIGH",
-      "regime": "RATES",
-      "tickers": [],
-      "regions": [
-        "CHINA"
+      "id": "5915d8290dfdad45dc0d0997e64b40e7",
+      "title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
+      "summary": "Record-high diesel prices are rippling through the U.S. oil patch, inflating drilling and completion budgets, triggering crude-hauling surcharges, and sparking a fierce scramble for natural gas-powered oilfield equipment. Driven by global distillate tightness and Middle East supply disruptions earlier this year, U.S. retail diesel prices surged to an all-time high of over $6.50 a gallon in September and have remained above the critical $5-a-gallon threshold since mid-July, according to AAA and Energy Information Administration data. As Oilprice.com\u2026",
+      "link": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html",
+      "source": "OilPrice",
+      "score": 31,
+      "severity": "CRITICAL",
+      "regime": "COMMODITIES",
+      "tickers": [
+        "WTI"
       ],
+      "regions": [],
+      "assets": [
+        "AI",
+        "COMMODITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "WTI",
+          "XAU",
+          "MINERS"
+        ],
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
+      },
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-12-02T03:13:17.289100Z"
+    },
+    {
+      "id": "7f0f34b83f9c3ab536b9bbb6b6139375",
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "source": "CNBC",
+      "score": 27,
+      "severity": "CRITICAL",
+      "regime": "AI",
+      "tickers": [
+        "NVDA"
+      ],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T03:13:05.520912Z"
+    },
+    {
+      "id": "434595542a44c023473d9e77be83f616",
+      "title": "Will Kevin Warsh ruin Christmas?",
+      "summary": "Could a Federal Reserve rate increase trigger another market selloff?",
+      "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 24,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
       "assets": [],
       "market_impact": {
         "bullish": [
+          "XAU",
+          "WTI",
           "DXY",
-          "JPY"
+          "DEFENSE"
         ],
         "bearish": [
-          "TLT",
           "SPY",
-          "QQQ"
+          "QQQ",
+          "AIRLINES"
         ]
       },
-      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
-      "published": "2026-12-02T03:06:03.268110Z"
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T03:13:04.051282Z"
     },
     {
-      "id": "8a6307869b722b15440086c243a0b39c",
-      "title": "Warren Buffet's Japan Investment Legacy",
-      "summary": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
-      "source": "Bloomberg",
-      "score": 19,
+      "id": "8883f61fe0db66104b6aac005a5287ce",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120705\">CVE-2026-120705</a> OSGeo GeoServer XML Injection Vulnerability</li>\n</ul>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129243\" target=\"_blank\"><u>CVE-2026-129243</u></a> OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp;</li>\n</ul>\n</div>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136716\" target=\"_blank\"><u>CVE-2026-136716</u></a> Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability&nbsp;</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA",
+      "score": 21,
       "severity": "HIGH",
       "regime": "GEO-SHOCK",
-      "tickers": [
-        "DXY"
-      ],
-      "regions": [
-        "JAPAN"
-      ],
+      "tickers": [],
+      "regions": [],
       "assets": [
-        "EQUITIES"
+        "AI"
       ],
       "market_impact": {
         "bullish": [
@@ -71,67 +125,75 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-02T03:06:03.268184Z"
+      "published": "2026-12-02T03:13:20.745760Z"
     },
     {
-      "id": "dcb5ec325f8002ed1eda221b18f3d53f",
-      "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
-      "summary": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
-      "source": "Bloomberg",
-      "score": 9,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
+      "id": "e16db3a290ae73f0f75587c769515323",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "score": 16,
+      "severity": "HIGH",
+      "regime": "RATES",
       "tickers": [],
       "regions": [],
       "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-02T03:06:03.268047Z"
-    },
-    {
-      "id": "2f1e24e34474137cc88bc99fe26645ad",
-      "title": "Speech by Commissioner \u0160ef\u010dovi\u010d at the EU Investment and Business Forum in Argentina",
-      "summary": "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen.\nIt is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the...",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2647",
-      "source": "European Commission",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [
-        "EUR"
-      ],
-      "regions": [
-        "EUROPE"
-      ],
-      "assets": [
-        "AI",
-        "FX"
-      ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "DXY",
+          "JPY"
         ],
-        "bearish": []
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-02T03:06:14.148927Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-02T03:13:05.879288Z"
     },
     {
-      "id": "92405e7cb50ae743ccecbefdba6d6af1",
-      "title": "Japan\u2019s new automobile sales down 3.6% in November",
-      "summary": "The total declined for the second straight month amid continued weakness in minivehicle sales, according to industry data.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/02/japan-new-car-sales-down/",
-      "source": "Japan Times",
+      "id": "b293d4718c6e8f11922085b47e969427",
+      "title": "China controls export of \u2018legged\u2019 robots with possible military use - Financial Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVhEWG1oZ19FOV9ldURmYlZBcHJWQVpCdUtkUHhhdFZtZU5jMjgxNlBmdDdNbU55UTZkT2g3dS02cXI5cm1QWFBjSHhzQlNFcENnb3RxWHZGeXM0VXdUV3hQVW8yazR3MFZRVTVsdnVxZ3NvemZQTXZ4TFlTUnh6YjNYekY?oc=5\" target=\"_blank\">China controls export of \u2018legged\u2019 robots with possible military use</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVhEWG1oZ19FOV9ldURmYlZBcHJWQVpCdUtkUHhhdFZtZU5jMjgxNlBmdDdNbU55UTZkT2g3dS02cXI5cm1QWFBjSHhzQlNFcENnb3RxWHZGeXM0VXdUV3hQVW8yazR3MFZRVTVsdnVxZ3NvemZQTXZ4TFlTUnh6YjNYekY?oc=5",
+      "source": "Google Macro",
+      "score": 13,
+      "severity": "MEDIUM",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [
+        "CHINA"
+      ],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T03:13:22.309379Z"
+    },
+    {
+      "id": "0af1690cf9e791c57f791879e2dd3876",
+      "title": "Paolo Ardoino on Tether\u2019s $20 billion-plus investment portfolio and what\u2019s next",
+      "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
+      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+      "source": "The Block",
       "score": 5,
       "severity": "LOW",
       "regime": "AI",
       "tickers": [],
-      "regions": [
-        "JAPAN"
-      ],
+      "regions": [],
       "assets": [
         "AI"
       ],
@@ -144,55 +206,134 @@
         "bearish": []
       },
       "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-02T03:06:18.607728Z"
+      "published": "2026-12-02T03:13:19.733549Z"
+    },
+    {
+      "id": "805722fc313163c8048dbb7709798945",
+      "title": "Nscale\u2019s Chinese AI deals face scrutiny amid new US chip controls - Financial Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFdnltc2Q2eEZuNG9faHo2aldmZDhrZnFESDV3ekcyVEJEYk5WalMtODVnRkt4SG5WV1FpU2ZHWk5sRTRmWWtINTFlU2ZFSFR4Z2ZHeHUtekZVVFhURDEtQkVsNXBVOUx1cU84YXNJZEZSeXFTNDZkQ2w?oc=5\" target=\"_blank\">Nscale\u2019s Chinese AI deals face scrutiny amid new US chip controls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFdnltc2Q2eEZuNG9faHo2aldmZDhrZnFESDV3ekcyVEJEYk5WalMtODVnRkt4SG5WV1FpU2ZHWk5sRTRmWWtINTFlU2ZFSFR4Z2ZHeHUtekZVVFhURDEtQkVsNXBVOUx1cU84YXNJZEZSeXFTNDZkQ2w?oc=5",
+      "source": "Google Macro",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T03:13:22.309462Z"
     }
   ],
   "alerts": [
     {
-      "id": "2ff8b0873ec87b7021a83156b1af266f",
-      "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
-      "summary": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-      "source": "Bloomberg",
-      "score": 21,
-      "severity": "HIGH",
-      "regime": "RATES",
-      "tickers": [],
-      "regions": [
-        "CHINA"
+      "id": "5915d8290dfdad45dc0d0997e64b40e7",
+      "title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
+      "summary": "Record-high diesel prices are rippling through the U.S. oil patch, inflating drilling and completion budgets, triggering crude-hauling surcharges, and sparking a fierce scramble for natural gas-powered oilfield equipment. Driven by global distillate tightness and Middle East supply disruptions earlier this year, U.S. retail diesel prices surged to an all-time high of over $6.50 a gallon in September and have remained above the critical $5-a-gallon threshold since mid-July, according to AAA and Energy Information Administration data. As Oilprice.com\u2026",
+      "link": "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html",
+      "source": "OilPrice",
+      "score": 31,
+      "severity": "CRITICAL",
+      "regime": "COMMODITIES",
+      "tickers": [
+        "WTI"
       ],
+      "regions": [],
+      "assets": [
+        "AI",
+        "COMMODITIES"
+      ],
+      "market_impact": {
+        "bullish": [
+          "WTI",
+          "XAU",
+          "MINERS"
+        ],
+        "bearish": [
+          "AIRLINES",
+          "TRANSPORT"
+        ]
+      },
+      "why_it_matters": "Commodity repricing impacting inflation expectations and industrial supply chains.",
+      "published": "2026-12-02T03:13:17.289100Z"
+    },
+    {
+      "id": "7f0f34b83f9c3ab536b9bbb6b6139375",
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "source": "CNBC",
+      "score": 27,
+      "severity": "CRITICAL",
+      "regime": "AI",
+      "tickers": [
+        "NVDA"
+      ],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T03:13:05.520912Z"
+    },
+    {
+      "id": "434595542a44c023473d9e77be83f616",
+      "title": "Will Kevin Warsh ruin Christmas?",
+      "summary": "Could a Federal Reserve rate increase trigger another market selloff?",
+      "link": "https://www.ft.com/content/43eaa950-0108-4f72-8279-9c2b9f7f87d4?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "score": 24,
+      "severity": "HIGH",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [],
       "assets": [],
       "market_impact": {
         "bullish": [
+          "XAU",
+          "WTI",
           "DXY",
-          "JPY"
+          "DEFENSE"
         ],
         "bearish": [
-          "TLT",
           "SPY",
-          "QQQ"
+          "QQQ",
+          "AIRLINES"
         ]
       },
-      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
-      "published": "2026-12-02T03:06:03.268110Z"
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T03:13:04.051282Z"
     },
     {
-      "id": "8a6307869b722b15440086c243a0b39c",
-      "title": "Warren Buffet's Japan Investment Legacy",
-      "summary": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
-      "source": "Bloomberg",
-      "score": 19,
+      "id": "8883f61fe0db66104b6aac005a5287ce",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p>\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120705\">CVE-2026-120705</a> OSGeo GeoServer XML Injection Vulnerability</li>\n</ul>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129243\" target=\"_blank\"><u>CVE-2026-129243</u></a> OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp;</li>\n</ul>\n</div>\n<div class=\"ListContainerWrapper SCXW129498037 BCX8\">\n<ul>\n<li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136716\" target=\"_blank\"><u>CVE-2026-136716</u></a> Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability&nbsp;</li>\n</ul>\n<p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p>\n</div>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p><a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\" rel=\"noreferrer noopener\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</u></a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>KEV Catalog vulnerabilities</u></a>. CISA will continue to add vulnerabilities to the catalog that meet the <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities\" rel=\"noreferrer noopener\"><u>specified criteria</u></a>.</p>\n</div>\n<div class=\"OutlineElement Ltr SCXW1462417 BCX8\">\n<p>Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://cisasurvey.gov1.qualtrics.com/jfe/form/SV_1Zwu52kgK2OYf3w\" rel=\"noreferrer noopener\" target=\"_blank\"><u>KEV Nomination Form</u></a>. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.</p>\n</div>",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA",
+      "score": 21,
       "severity": "HIGH",
       "regime": "GEO-SHOCK",
-      "tickers": [
-        "DXY"
-      ],
-      "regions": [
-        "JAPAN"
-      ],
+      "tickers": [],
+      "regions": [],
       "assets": [
-        "EQUITIES"
+        "AI"
       ],
       "market_impact": {
         "bullish": [
@@ -208,67 +349,75 @@
         ]
       },
       "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
-      "published": "2026-12-02T03:06:03.268184Z"
+      "published": "2026-12-02T03:13:20.745760Z"
     },
     {
-      "id": "dcb5ec325f8002ed1eda221b18f3d53f",
-      "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
-      "summary": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
-      "source": "Bloomberg",
-      "score": 9,
-      "severity": "MEDIUM",
-      "regime": "GENERAL",
+      "id": "e16db3a290ae73f0f75587c769515323",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "Federal Reserve",
+      "score": 16,
+      "severity": "HIGH",
+      "regime": "RATES",
       "tickers": [],
       "regions": [],
       "assets": [],
-      "market_impact": {},
-      "why_it_matters": "Macro-sensitive market development.",
-      "published": "2026-12-02T03:06:03.268047Z"
-    },
-    {
-      "id": "2f1e24e34474137cc88bc99fe26645ad",
-      "title": "Speech by Commissioner \u0160ef\u010dovi\u010d at the EU Investment and Business Forum in Argentina",
-      "summary": "European Commission Speech Buenos Aires, 01 Dec 2026 Thank you Minister Quirno, and good morning, ladies and gentlemen.\nIt is wonderful to be here in Buenos Aires, which for centuries has acted as a gateway to the...",
-      "link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2647",
-      "source": "European Commission",
-      "score": 5,
-      "severity": "LOW",
-      "regime": "AI",
-      "tickers": [
-        "EUR"
-      ],
-      "regions": [
-        "EUROPE"
-      ],
-      "assets": [
-        "AI",
-        "FX"
-      ],
       "market_impact": {
         "bullish": [
-          "NVDA",
-          "SEMIS",
-          "QQQ"
+          "DXY",
+          "JPY"
         ],
-        "bearish": []
+        "bearish": [
+          "TLT",
+          "SPY",
+          "QQQ"
+        ]
       },
-      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-02T03:06:14.148927Z"
+      "why_it_matters": "Central-bank repricing affecting yields, FX, liquidity and equities.",
+      "published": "2026-12-02T03:13:05.879288Z"
     },
     {
-      "id": "92405e7cb50ae743ccecbefdba6d6af1",
-      "title": "Japan\u2019s new automobile sales down 3.6% in November",
-      "summary": "The total declined for the second straight month amid continued weakness in minivehicle sales, according to industry data.",
-      "link": "https://www.japantimes.co.jp/business/2026/12/02/japan-new-car-sales-down/",
-      "source": "Japan Times",
+      "id": "b293d4718c6e8f11922085b47e969427",
+      "title": "China controls export of \u2018legged\u2019 robots with possible military use - Financial Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVhEWG1oZ19FOV9ldURmYlZBcHJWQVpCdUtkUHhhdFZtZU5jMjgxNlBmdDdNbU55UTZkT2g3dS02cXI5cm1QWFBjSHhzQlNFcENnb3RxWHZGeXM0VXdUV3hQVW8yazR3MFZRVTVsdnVxZ3NvemZQTXZ4TFlTUnh6YjNYekY?oc=5\" target=\"_blank\">China controls export of \u2018legged\u2019 robots with possible military use</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVhEWG1oZ19FOV9ldURmYlZBcHJWQVpCdUtkUHhhdFZtZU5jMjgxNlBmdDdNbU55UTZkT2g3dS02cXI5cm1QWFBjSHhzQlNFcENnb3RxWHZGeXM0VXdUV3hQVW8yazR3MFZRVTVsdnVxZ3NvemZQTXZ4TFlTUnh6YjNYekY?oc=5",
+      "source": "Google Macro",
+      "score": 13,
+      "severity": "MEDIUM",
+      "regime": "GEO-SHOCK",
+      "tickers": [],
+      "regions": [
+        "CHINA"
+      ],
+      "assets": [],
+      "market_impact": {
+        "bullish": [
+          "XAU",
+          "WTI",
+          "DXY",
+          "DEFENSE"
+        ],
+        "bearish": [
+          "SPY",
+          "QQQ",
+          "AIRLINES"
+        ]
+      },
+      "why_it_matters": "Geopolitical escalation affecting commodities, shipping and cross-asset volatility.",
+      "published": "2026-12-02T03:13:22.309379Z"
+    },
+    {
+      "id": "0af1690cf9e791c57f791879e2dd3876",
+      "title": "Paolo Ardoino on Tether\u2019s $20 billion-plus investment portfolio and what\u2019s next",
+      "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
+      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+      "source": "The Block",
       "score": 5,
       "severity": "LOW",
       "regime": "AI",
       "tickers": [],
-      "regions": [
-        "JAPAN"
-      ],
+      "regions": [],
       "assets": [
         "AI"
       ],
@@ -281,7 +430,32 @@
         "bearish": []
       },
       "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
-      "published": "2026-12-02T03:06:18.607728Z"
+      "published": "2026-12-02T03:13:19.733549Z"
+    },
+    {
+      "id": "805722fc313163c8048dbb7709798945",
+      "title": "Nscale\u2019s Chinese AI deals face scrutiny amid new US chip controls - Financial Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFdnltc2Q2eEZuNG9faHo2aldmZDhrZnFESDV3ekcyVEJEYk5WalMtODVnRkt4SG5WV1FpU2ZHWk5sRTRmWWtINTFlU2ZFSFR4Z2ZHeHUtekZVVFhURDEtQkVsNXBVOUx1cU84YXNJZEZSeXFTNDZkQ2w?oc=5\" target=\"_blank\">Nscale\u2019s Chinese AI deals face scrutiny amid new US chip controls</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOXlNVk9YYWlJXzlFdnltc2Q2eEZuNG9faHo2aldmZDhrZnFESDV3ekcyVEJEYk5WalMtODVnRkt4SG5WV1FpU2ZHWk5sRTRmWWtINTFlU2ZFSFR4Z2ZHeHUtekZVVFhURDEtQkVsNXBVOUx1cU84YXNJZEZSeXFTNDZkQ2w?oc=5",
+      "source": "Google Macro",
+      "score": 5,
+      "severity": "LOW",
+      "regime": "AI",
+      "tickers": [],
+      "regions": [],
+      "assets": [
+        "AI"
+      ],
+      "market_impact": {
+        "bullish": [
+          "NVDA",
+          "SEMIS",
+          "QQQ"
+        ],
+        "bearish": []
+      },
+      "why_it_matters": "AI and semiconductor developments impacting technology leadership and capex cycles.",
+      "published": "2026-12-02T03:13:22.309462Z"
     }
   ]
 }
